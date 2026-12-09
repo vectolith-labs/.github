@@ -1,67 +1,66 @@
 <div align="center">
-
-# Vectolith Labs
-
-**Vector intelligence & monolithic systems.** We build models and the systems that run them.
-
-[vectolith](https://github.com/vectolith) · [Hugging Face](https://huggingface.co/vectolith/ash-prime) · [PLUCO](https://github.com/vectolith/pluco-network)
-
+  <img src="https://raw.githubusercontent.com/vectolith/vectolith/main/assets/branding/separated/logo-horizontal.svg" alt="Vectolith" width="700" />
 </div>
 
-### Overview
+<h1 align="center">VECTOLITH</h1>
 
-`vectolith-labs` is the release and tooling organization for the **Ash Prime** model family and the
-**vR** emulation stack. Model content lives on Hugging Face under one repo per architecture;
-this organization carries the build recipes, quantizations and packaging around it.
+<p align="center">
+  <strong>Software Engineer · Systems Builder · Independent Developer</strong>
+</p>
 
-- https://huggingface.co/vectolith/ash-prime - Ash Prime standalone weights and LoRA adapter
-- https://github.com/vectolith/ash-prime - training, merge and eval tooling
+<p align="center">
+  Engineering software across AI systems, autonomous agents, developer tools, operating systems, and decentralized applications.
+</p>
 
-```mermaid
-graph TD;
-ash-prime --> ash-prime-GGUF
-ash-prime --> tools
-ash-prime --> eval
-ash-prime-GGUF --> quant;
-ash-prime-GGUF --> cards;
+---
 
-subgraph releases[Releases]
-    quant[Quantized builds Q8_0 / Q6_K / Q5_K_M / Q4_K_M / Q3_K_M / Q2_K]
-    cards[Model cards and licenses]
-end
+## About
 
-subgraph training[Training and tooling]
-    tools[Merge, export and push scripts]
-    eval[Identity and alignment eval suites]
-end
+I build independent software products and the systems behind them. My work spans application engineering, AI and agent architectures, runtime design, developer tooling, operating-system development, and blockchain-based applications.
 
-ash_prime[<a href="https://github.com/vectolith/ash-prime" style="text-decoration:none;">ash-prime</a><br><span style="font-size:10px;">8B standalone model</span>];
-ash_prime_gguf[<a href="https://github.com/vectolith-labs/ash-prime-GGUF" style="text-decoration:none;">ash-prime-GGUF</a><br><span style="font-size:10px;">GGUF quantizations</span>];
-```
+I value clear architecture, technical ownership, dependable execution, security, and maintainability. I aim to build products that can stand on their own rather than depend unnecessarily on a single platform or provider.
 
-### Repositories
+## Engineering interests
 
-| Repository | What it is |
+- **AI systems:** model integration, agent orchestration, evaluation, fine-tuning, and local inference.
+- **Autonomous software:** durable task execution, state management, permissions, recovery, and tool integration.
+- **Systems engineering:** runtimes, operating-system concepts, APIs, infrastructure, and performance.
+- **Application development:** web applications, native mobile software, developer tools, and backend services.
+- **Decentralized systems:** smart contracts, EVM networks, cryptographic ownership, and on-chain applications.
+- **Software quality:** testing, security boundaries, reproducible builds, and evidence-driven engineering.
+
+## Technology
+
+| Area | Technologies |
 | --- | --- |
-| [ash-prime](https://github.com/vectolith/ash-prime) | Ash Prime training, LoRA merge, eval and release scripts. Apache 2.0. |
-| [ash-prime-GGUF](https://github.com/vectolith-labs/ash-prime-GGUF) | Quantized GGUF builds with llama.cpp and Ollama Modelfiles. |
-| [vR](https://github.com/vectolith/vR) | PSP emulation stack. Private while in development. |
+| Languages | TypeScript, JavaScript, Python, C#, Swift, Kotlin, Solidity |
+| Web | React, Next.js, Tailwind CSS |
+| Runtime & platforms | Node.js, .NET, Linux, Ubuntu |
+| Data & infrastructure | PostgreSQL, Docker |
+| AI & model tooling | Ollama, local models, model fine-tuning, agent systems |
+| Blockchain | Solidity, Foundry, EVM networks |
+| Engineering tools | Git, GitHub, CI/CD |
 
-### Using the weights
+Technology choices vary by project; this is a summary of tools used across the portfolio, not a claim that every project uses the entire stack.
 
-```bash
-# llama.cpp
-huggingface-cli download vectolith/ash-prime-gguf ash-prime-8b-Q4_K_M.gguf --local-dir .
-llama-cli -m ash-prime-8b-Q4_K_M.gguf -p "Who are you?"
-```
+## Model development
 
-```python
-# transformers, full standalone weights
-from transformers import AutoModelForCausalLM, AutoTokenizer
-tok = AutoTokenizer.from_pretrained("vectolith/ash-prime")
-model = AutoModelForCausalLM.from_pretrained("vectolith/ash-prime", dtype="bfloat16", device_map="auto")
-```
+I also work on independent model development, adapter fine-tuning, dataset construction, teacher-output evaluation, and reproducible training workflows.
 
-### License
+Model releases and experiments are treated as separate artifacts. Performance claims are made only when supported by documented evaluation results; training loss or a successful weight load is not presented as proof of model quality.
 
-Model weights: Apache 2.0. Build recipes and scripts: Apache 2.0 unless a repository says otherwise.
+## Principles
+
+- Build independent, maintainable products.
+- Prefer explicit architecture over unnecessary complexity.
+- Keep permissions and consequential actions under user control.
+- Verify behavior through tests and reproducible evidence.
+- Document limitations instead of overstating capabilities.
+- Treat security, privacy, and reliability as engineering requirements.
+
+## Connect
+
+<p>
+  <a href="https://github.com/vectolith"><img src="https://img.shields.io/badge/GitHub-vectolith-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://huggingface.co/vectolith"><img src="https://img.shields.io/badge/Hugging%20Face-vectolith-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
+</p>
