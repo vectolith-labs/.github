@@ -61,6 +61,6 @@ Model releases and experiments are treated as separate artifacts. Performance cl
 ## Connect
 
 <p>
-  <a href="https://github.com/vectolith"><img src="https://img.shields.io/badge/GitHub-vectolith-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://huggingface.co/vectolith"><img src="https://img.shields.io/badge/Hugging%20Face-vectolith-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
+  <a href="https://github.com/vectolith-labs"><img src="https://img.shields.io/badge/GitHub-vectolith--labs-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://huggingface.co/vectolith-labs"><img src="https://img.shields.io/badge/Hugging%20Face-vectolith--labs-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
 </p>
