@@ -1,26 +1,21 @@
-## Partners and upstream credits
+## Vectolith Labs projects
 
-Vectolith Labs builds on open work. The following projects and organizations make our releases possible.
+Vectolith Labs maintains the repositories that support its runtime, inference, automation, and release workflows.
 
-### Qwen (Alibaba)
+### Native runtime
 
-- Base models for the Ash Prime family. Ash Prime is trained on Qwen3-8B.
-- License: Apache 2.0.
+- [blud.cpp](https://github.com/vectolith-labs/blud.cpp) - native C++20 runtime and inference engine.
 
-### Hugging Face
+### Tensor library
 
-- Model hosting for [vectolith/ash-prime](https://huggingface.co/vectolith/ash-prime) and the GGUF releases.
-- Hub tooling used by the fetch, merge and push scripts in this organization.
+- [ggml](https://github.com/vectolith-labs/ggml) - tensor and CPU-kernel primitives.
 
-### ggml / llama.cpp
+### Model releases
 
-- The GGUF format and the quantization kernels behind every build in `ash-prime-GGUF`.
-- https://github.com/ggml-org/llama.cpp · https://github.com/ggml-org/ggml
+- [ash-prime-GGUF](https://github.com/vectolith-labs/ash-prime-GGUF) - quantized Ash Prime model releases.
 
-### Ollama
+### Operations
 
-- Modelfiles and local serving instructions shipped with the quantized builds.
-
-### Open source contributors
-
-- Every dependency vendored by the training and emulation repositories. See each repository's lockfiles and `NOTICE` files for the full list.
+- [gha](https://github.com/vectolith-labs/gha) - self-hosted runner helpers.
+- [ci](https://github.com/vectolith-labs/ci) - organization CI runner management.
+- [media](https://github.com/vectolith-labs/media) - Vectolith Labs media assets.
