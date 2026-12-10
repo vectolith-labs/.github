@@ -16,7 +16,7 @@ Conventional-style subjects are preferred:
 ```
 feat(quant): add Q3_K_M build
 fix(merge): keep rope scaling when folding LoRA
-docs: correct llama.cpp example
+docs: correct BLUD example
 ```
 
 ## Model and quantization changes
